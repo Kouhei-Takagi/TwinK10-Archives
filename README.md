@@ -23,6 +23,7 @@ From the collision points of physical bottlenecks, supply chain vulnerabilities,
 ## 📚 Latest Reports
 
 <!-- REPORTS_LIST_START -->
+- **[2026-11-30](reports/2026/11/2026-11-30_TwinK10_Report.md)** — TwinK10 Future Technology & Strategic Development Report (`2026-11-30 19:24:05`)
 - **[2026-11-29](reports/2026/11/2026-11-29_TwinK10_Report.md)** — TwinK10 Future Technology & Strategic Development Report (`2026-11-29 19:24:10`)
 - **[2026-11-28](reports/2026/11/2026-11-28_TwinK10_Report.md)** — TwinK10 Future Technology & Strategic Development Report (`2026-11-28 19:24:21`)
 - **[2026-11-27](reports/2026/11/2026-11-27_TwinK10_Report.md)** — TwinK10 Future Technology & Strategic Development Report (`2026-11-27 19:23:40`)
